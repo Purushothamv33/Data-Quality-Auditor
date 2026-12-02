@@ -1,0 +1,15 @@
+customer_id,full_name,email,city,signup_date,date_of_birth,total_spend
+C001,Aarav Sharma,aarav.sharma@example.com,Bengaluru,2024-01-15,1996-04-12,12500
+C002,Diya Nair,diya.nair@example.com,Kochi,2024-02-03,1998-11-23,8400
+C003,Rohan Mehta,rohan.mehta@example,Mumbai,2024-02-18,1992-07-05,15300
+C004,Sneha Iyer,,Chennai,2024-03-01,1995-01-30,6200
+C005,Kabir Khan,kabir.khan@example.com,,2024-13-05,1990-09-17,9800
+C006,Ananya Rao,ananya.rao.example.com,Mysuru,2024-04-22,2000-02-29,4300
+C002,Diya Nair,diya.nair@example.com,Kochi,2024-02-03,1998-11-23,8400
+C007,Vikram Singh,vikram.singh@example.org,Jaipur,15/05/2024,1988-12-02,22100
+C008,Meera Das,meera..das@example.com,Kolkata,2024-06-10,1999-02-29,
+C009,,arjun.p@example.net,Pune,2024-07-07,1994-06-21,7600
+C010,Ishita Bose,ishita.bose@example.com,Delhi,N/A,1997-08-14,11200
+C001,Aarav Sharma,aarav.sharma@example.com,Bengaluru,2024-01-15,1996-04-12,12500
+C011,Nikhil Verma,nikhil@@example.com,Hyderabad,2024-08-19,,5400
+C012,"Fernandes, Priya",priya.f+shop@example.com,Goa,2024-09-30,1993-03-08,13900

@@ -1,4 +1,3 @@
-
 # CSV Data Quality Auditor
 
 A command-line tool that finds common data-quality problems in a CSV file before the data is analysed or imported into a database.
